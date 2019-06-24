@@ -1,5 +1,5 @@
 **Custom Packs**
 
-[**Vanilla Tweaks**]
+[**Vanilla Tweaks**](https://github.com/Amphyross/Amph-lified/wiki/Vanilla-Tweaks-Packs)
 
 [**Voodoo Packs**]
