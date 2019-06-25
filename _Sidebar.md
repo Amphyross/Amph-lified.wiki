@@ -2,4 +2,4 @@
 
 [**Vanilla Tweaks**](https://github.com/Amphyross/Amph-lified/wiki/Vanilla-Tweaks-Packs)
 
-[**Voodoo Packs**]
+[**Voodoo Packs**](https://github.com/Amphyross/Amph-lified/wiki/Voodoo-Packs)
