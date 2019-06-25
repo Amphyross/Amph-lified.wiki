@@ -17,7 +17,7 @@ https://vanillatweaks.net/picker/datapacks/
 * Multiplayer Sleep
 * Nether Portal Coords
 * [Sethome](https://github.com/Amphyross/Amph-lified/wiki/Sethome)
-* Silence Mobs
+* [Silence Mobs](https://github.com/Amphyross/Amph-lified/wiki/Silence-Mobs)
 * Tag
 * Thunder Shrine
 * Track Raw Statistics (admin only)
