@@ -1,2 +1,2 @@
-/trigger sethome
-/trigger home
+* /trigger sethome
+* /trigger home
