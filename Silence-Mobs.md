@@ -1,0 +1,1 @@
+Name a nametag "silence me" and apply it to a mob, it will then be silenced
