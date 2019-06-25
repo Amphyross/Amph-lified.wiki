@@ -19,7 +19,7 @@ https://vanillatweaks.net/picker/datapacks/
 * [Sethome](https://github.com/Amphyross/Amph-lified/wiki/Sethome)
 * [Silence Mobs](https://github.com/Amphyross/Amph-lified/wiki/Silence-Mobs)
 * Tag
-* Thunder Shrine
+* [Thunder Shrine (admin only)](https://github.com/Amphyross/Amph-lified/wiki/Thunder-Shrine)
 * Track Raw Statistics (admin only)
 * Track Statistics (admin only)
 * Treasure Gems (gem villagers)
