@@ -1,0 +1,1 @@
+20% chance to drop paper when stripping log blocks
