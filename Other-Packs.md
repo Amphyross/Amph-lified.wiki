@@ -1,1 +1,1 @@
-* [Craftable Trident](
+* [Craftable Trident](https://github.com/Amphyross/Amph-lified/wiki/Craftable-Trident)
