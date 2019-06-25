@@ -4,19 +4,19 @@ https://vanillatweaks.net/picker/datapacks/
 * Anti-Creeper Grief
 * Anti-Enderman Grief
 * Anti-Ghast grief
-* Coordinates HUD
+* [Coordinates HUD](https://github.com/Amphyross/Amph-lified/wiki/Coordinates-HUD)
 * Count Mob Deaths
 * Custom Villager Shops (Admin only)
-* Customizable Armor Stands
+* [Customizable Armor Stands](https://github.com/Amphyross/Amph-lified/wiki/Custom-Armor-Stands)
 * Double Shulker Shells
 * Dragon Drops Elytra
 * Gem Villagers
-* Item Averages
+* [Item Averages](https://github.com/Amphyross/Amph-lified/wiki/Item-Averages)
 * Larger Phantoms
 * More Mob Heads
 * Multiplayer Sleep
 * Nether Portal Coords
-* Sethome
+* [Sethome](https://github.com/Amphyross/Amph-lified/wiki/Sethome)
 * Silence Mobs
 * Tag
 * Thunder Shrine
