@@ -1,0 +1,2 @@
+/trigger sethome
+/trigger home
