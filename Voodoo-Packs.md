@@ -1,18 +1,18 @@
 http://mc.voodoobeard.com
 
-* Item Magnet
+* [Item Magnet](https://github.com/Amphyross/Amph-lified/wiki/Item-Magnet)
 * Tridents O' Plenty
-* Crop Harvesting
-* Paperbark
+* [Crop Harvesting](https://github.com/Amphyross/Amph-lified/wiki/Crop-Harvesting)
+* [Paperbark](https://github.com/Amphyross/Amph-lified/wiki/Paper-Bark)
 * Creeper Dungeon
-* Mendifinity
-* Plated Elytra
-* Weakened Bedrock
-* Tree Pots
+* [Mendifinity](https://github.com/Amphyross/Amph-lified/wiki/Mendifinity)
+* [Plated Elytra](https://github.com/Amphyross/Amph-lified/wiki/Plated-Elytra)
+* [Weakened Bedrock](https://github.com/Amphyross/Amph-lified/wiki/Weakened-Bedrock)
+* [Tree Pots](https://github.com/Amphyross/Amph-lified/wiki/Tree-Pots)
 * PvP Player Heads (no idea if it will work with keepinventory)
-* Dimensional Quarry
-* Disenchanting
+* [Dimensional Quarry](https://github.com/Amphyross/Amph-lified/wiki/Dimensional-Quarry)
+* [Disenchanting](https://github.com/Amphyross/Amph-lified/wiki/Disenchanting)
 * Deep Mobs
 * Trader Notify
-* Killer Bunny
-* Zombie Leather
+* [Killer Bunny](https://github.com/Amphyross/Amph-lified/wiki/Killer-Bunny)
+* [Zombie Leather](https://github.com/Amphyross/Amph-lified/wiki/Zombie-Leather)
